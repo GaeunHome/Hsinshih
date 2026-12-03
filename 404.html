@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>找不到頁面</title>
+    <script>
+        // 舊頁面網址（改名前）導向新檔名
+        (function () {
+            var base = '/Hsinshih/';
+            var moved = {
+                'pages/contact.html': 'pages/contact.html',
+                'pages/line.html': 'pages/line.html',
+                'pages/sportline.html': 'pages/sport_line.html',
+                'pages/breakfastline.html': 'pages/breakfast_line.html',
+                'pages/bussinessline.html': 'pages/business_line.html',
+                'pages/ergonomicsline.html': 'pages/ergonomics_line.html',
+                'pages/videointroduction.html': 'pages/video_introduction.html'
+            };
+            var path = decodeURIComponent(location.pathname);
+            if (path.toLowerCase().indexOf(base.toLowerCase()) !== 0) return;
+            var rel = path.slice(base.length);
+            var target = moved[rel.toLowerCase()];
+            if (target && target !== rel) {
+                location.replace(base + target + location.search + location.hash);
+            }
+        })();
+    </script>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+            color: #333;
+        }
+
+        a {
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>找不到這個頁面</h1>
+    <p><a href="/Hsinshih/">回到信實宿舍首頁</a></p>
+</body>
+
+</html>
