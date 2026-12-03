@@ -8,24 +8,24 @@ body{
 }
 
 #refrigerator{
-    background-image: url('../Images/廚房.jpg');
+    background-image: url('../images/kitchen.jpg');
 }
 #study_room{
-    background-image: url('../Images/自習室背景.jpg');
+    background-image: url('../images/study_room_bg.jpg');
 }
 #laundry_room{
-    background-image: url('../Images/洗衣房.jpg');
+    background-image: url('../images/laundry_room.jpg');
 }
 #cooking_room{
-    background-image: url('../Images/廚房.jpg');
+    background-image: url('../images/kitchen.jpg');
 }
 
 /*----------字體----------*/
 @font-face {
     font-family: '蠟筆體';
-    src: url('../fonts/蠟筆體.woff') format("woff"),
-        url('../fonts/fu/蠟筆體.ttf') format("truetype"),
-        url('../fonts/蠟筆體.eot') format("embedded-opentype");
+    src: url('../fonts/crayon.woff') format("woff"),
+        url('../fonts/crayon.ttf') format("truetype"),
+        url('../fonts/crayon.eot') format("embedded-opentype");
 }
 
 /*----------上方菜單----------*/

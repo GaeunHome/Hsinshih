@@ -5,6 +5,8 @@
 
 為中原大學新生提供一個介紹校園周邊環境和推薦店家的平台，幫助他們更快速地融入大學生活。透過網頁設計和影片內容，提供實用的資訊並營造親切感。
 
+🔗 網站：<https://gaeunhome.github.io/Hsinshih/>
+
 ## 團隊成員
 
 | 角色 | 成員 |
@@ -30,17 +32,26 @@
 
 ```
 Hsinshih/
-├── index.html              # 首頁（假設）
+├── index.html                  # 首頁
+├── pages/                      # 子頁面
+│   ├── video_introduction.html # 宿舍影片介紹
+│   ├── refrigerator.html       # 冰箱區
+│   ├── study_room.html         # 公共空間
+│   ├── laundry_room.html       # 洗衣房
+│   ├── cooking_room.html       # 炊膳室
+│   ├── environment.html        # 周遭環境
+│   ├── line.html               # 路線總覽
+│   ├── sport_line.html         # 路線：體育園區
+│   ├── breakfast_line.html     # 路線：全人村小門
+│   ├── business_line.html      # 路線：商學小門
+│   ├── ergonomics_line.html    # 路線：工學小門
+│   ├── member.html             # 組員介紹
+│   └── contact.html            # 聯繫我們
 ├── assets/
-│   ├── Css/                # 樣式表
-│   │   ├── Contact.css
-│   │   ├── facility.css
-│   │   ├── introduction.css
-│   │   ├── Line.css
-│   │   ├── text_en.css
-│   │   ├── tool.css
-│   │   └── tool2.css
-│   ├── Images/             # 圖片素材
-│   └── fonts/              # 自訂字體（蠟筆體）
+│   ├── css/                    # 樣式表（檔名對應頁面；facility.css 供四個公共區域頁面共用）
+│   ├── images/                 # 圖片素材
+│   └── fonts/                  # 自訂字體（crayon：蠟筆體）
 └── README.md
 ```
+
+> GitHub Pages 由 `main` 分支根目錄發佈，`index.html` 須留在根目錄。檔名一律小寫、以底線分隔（GitHub Pages 區分大小寫）。

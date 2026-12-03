@@ -7,9 +7,9 @@ body{
 /*----------字體----------*/
 @font-face {
     font-family: '蠟筆體';
-    src: url('../fonts/蠟筆體.woff') format("woff"),
-        url('../fonts/fu/蠟筆體.ttf') format("truetype"),
-        url('../fonts/蠟筆體.eot') format("embedded-opentype");
+    src: url('../fonts/crayon.woff') format("woff"),
+        url('../fonts/crayon.ttf') format("truetype"),
+        url('../fonts/crayon.eot') format("embedded-opentype");
 }
 
 /*----------上方菜單----------*/
